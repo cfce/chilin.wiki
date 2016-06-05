@@ -250,15 +250,7 @@ add species support in chilin
 -----------------------------
 
 After these preparation of software and reference data, if you are using our prepared hg38_, hg19_, mm10_, mm9_ dependent data, you can skip this part because setup.py already sets `chilin.conf.filled` for you.
-If you have your own reference data, open your favorite text editor, appending section in `chilin.conf.filled` file add in species support like this.
-
-fill in the section with your own data absolute path, then append filled following section
-
-.. literalinclude:: hg19.conf
-   :language: ini
-   :linenos:
-
-after conf, see details about this in species_.
+If you have your own reference data, open your favourite text editor, appending section in `chilin.conf.filled` file add in species support in species_ section.
 
 .. _species: http://cistrome.org/chilin/Manual.html#envvar-[species]
 
