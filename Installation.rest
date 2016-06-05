@@ -260,24 +260,9 @@ fill in the section with your own data absolute path, then append filled followi
 
 after conf, see details about this in species_.
 
-
 .. _species: http://cistrome.org/chilin/Manual.html#envvar-[species]
 
 A config file frame can be found in the `chilin.conf` in the root directory.
-
-A hg19 example is like this:
-
-[hg19]
-genome_index =
-# fasta file separated by chromosome, such as chr1.fa
-genome_dir =
-chrom_len =
-dhs =
-## blacklist region
-velcro =
-conservation =
-geneTable =
-
 
 Lastly, Installation of mdseqpos needs R `seqLogo` package, open R console and install dependent R packages:
 
