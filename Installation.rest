@@ -6,7 +6,7 @@ The two versions are synchronized between https://github.com/cfce/chilin/ and ht
 
 Before installation, make sure that you have gcc, g++, make and java in place, we provide the installation for common system for these dependency.
 
-.. _dependentsoft:
+.. _dependentsoft: https://github.com/cfce/chilin/wiki/Installation#dependent-software-list
 
 Dependent software list
 =======================
@@ -242,7 +242,9 @@ If you
 * want to prepare by yourself
 * you have species not in our list
 
-see details about the :ref:`dependent data<dependentdata>`.
+see details about the dependentdata_.
+
+.. _dependentdata: https://github.com/cfce/chilin/wiki/Appendix#data-details
 
 add species support in chilin
 -----------------------------
