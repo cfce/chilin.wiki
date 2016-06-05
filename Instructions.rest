@@ -151,11 +151,13 @@ Each step control is tolerant, continue running even tool failed processing.
 - --dont_remove, keep temporary files
 - --dry-run, mimic run chilin command
 - --threads, BWA, Bowtie and FastQC multithreads options.
-- --mapper, to choose mapping tools, should match your genome index in :envvar:`genome index<genome_index>`
+- --mapper, to choose mapping tools, should match your genome index 
+
 
 Instructions to config file
 ==============================
-Please see in the http://cistrome.org/chilin/Manual.html#instructions-to-config-file .
+Please see in the http://cistrome.org/chilin/Manual.html#instructions-to-config-file.
+
 
 Instructions to results
 ~~~~~~~~~~~~~~~~~~~~~~~
