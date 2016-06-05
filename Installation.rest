@@ -88,7 +88,7 @@ Ubuntu and debian installation
                      #Tex
                      sudo apt-get install texlive-latex-base
 
-Then continue to install :ref:`chilin <install_chilin>`.
+Then continue to install `chilin <https://github.com/cfce/chilin/wiki/Installation#install-chilin>`.
 
 --------
 
@@ -106,7 +106,7 @@ For centos, use:
                      sudo easy_install Cython
                      sudo yum install tetex
 
-Then continue to install :ref:`chilin <install_chilin>`.
+Then continue to install `chilin <https://github.com/cfce/chilin/wiki/Installation#install-chilin>`.
 
 ----------
 
