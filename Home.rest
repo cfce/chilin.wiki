@@ -28,7 +28,9 @@ ChiLin_ provides a more flexible solution for understanding the ChIP-seq analysi
 * `QC report Summary Table instructions`_
 .. _QC report Summary Table instructions: http://cistrome.org/chilin/_downloads/instructions.pdf
 
-* Instructions to data analysis results
+* `Instructions to data analysis results`_
+
+.. _Instructions to data analysis results: https://github.com/cfce/chilin/wiki/Instructions#instructions-to-results
 
 **Getting help**
 
