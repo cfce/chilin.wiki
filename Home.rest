@@ -13,7 +13,7 @@ Introduction
 
 * Along with the popularity of the technique and the increasingly huge number of highthroughput datasets, it may be confusing for biologists to get a quick and easy access to understand their biological meaning, and the same important thing is the unbiased judgement of the data quality. So, it's necessary for us to establish a universal and user-friendly ChIP-seq data analysis pipeline for biologists.
 
-* For bioinformaticians, this may be one of the most extensible and flexible ChIP-seq pipeline implemented with python so far.
+* For bioinformaticians, this may be one of the most extensible and flexible ChIP-seq and DNase-seq pipeline implemented with python so far.
 
 * ChiLin has been used in many Cistrome related projects which generated thousands of ChIP-seq and DNase-seq datasets.
 
