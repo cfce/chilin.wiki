@@ -264,13 +264,7 @@ after conf, see details about this in species_.
 
 A config file frame can be found in the `chilin.conf` in the root directory.
 
-Lastly, Installation of mdseqpos needs R `seqLogo` package, open R console and install dependent R packages:
-
-     .. code-block:: bash
-
-                     R -e "source('http://bioconductor.org/biocLite.R');biocLite('seqLogo');library(seqLogo)"
-
-The last step of installation is running `source chilin_env/bin/activate && python setup.py install`. Remember to source your "chilin_env/bin/activate " everytime or put them into your .bashrc.
+Remember to source your "chilin_env/bin/activate " or put them into your .bashrc or .bash_profile.
 
 Test installation
 -----------------
@@ -284,7 +278,7 @@ Test installation with demo data,
 
                      # if you are using slurm sytem
                      cd demo
-                     # submit cluster script `foxa1`
+                     # submit slurm cluster script `foxa1`
                      sbatch foxa1
 
 Check demo data results,
