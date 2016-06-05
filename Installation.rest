@@ -88,8 +88,9 @@ Ubuntu and debian installation
                      #Tex
                      sudo apt-get install texlive-latex-base
 
-Then continue to install `chilin <https://github.com/cfce/chilin/wiki/Installation#install-chilin>`.
+Then continue to install chilin_.
 
+.. _chilin: https://github.com/cfce/chilin/wiki/Installation#install-chilin
 --------
 
 Centos and Fedora installation
@@ -106,7 +107,7 @@ For centos, use:
                      sudo easy_install Cython
                      sudo yum install tetex
 
-Then continue to install `chilin <https://github.com/cfce/chilin/wiki/Installation#install-chilin>`.
+Then continue to install chilin_.
 
 ----------
 
@@ -138,19 +139,20 @@ For mac, we suggest using `macports`_, before install macport, user need to have
 
 .. note::
 
-       Install one the of dependent software `mdseqpos`_ on mac should use gcc copiler (use port) instead of llvm-gcc.
+       Install one the of built-in software mdseqpos on mac should use gcc compiler (use port) instead of llvm-gcc.
 
 Install R_, MacTex, ImageMagick_ and ghostscript_ manually.
 
 See the method to use gcc on mac instead llvm <http://stackoverflow.com/questions/8361002/how-to-use-the-gcc-installed-in-macports/8372496#8372496> and <http://stackoverflow.com/questions/837992/update-gcc-on-osx>
 
-.. code-block:: python
+.. code-block:: bash
 
                 port search gcc
                 sudo port install gcc49
                 sudo port select --set gcc mp-gcc49
 
-Then continue to install :ref:`chilin <install_chilin>`.
+
+Then continue to install chilin_.
 
 --------
 
@@ -164,7 +166,8 @@ Test and install pipeline software
 
 - Type "which gcc g++ java make gs convert pdflatex R cython" to check the installation.
 
-After solving the :ref:`dependent prerequisites<dependentsoft>`, install chilin as followings,
+After solving the dependentsoft_, install chitin as followings,
+
      .. code-block:: bash
 
                      wget -c http://cistrome.org/chilin/_downloads/chilin.tgz
@@ -186,7 +189,7 @@ Then, check your installation::
                 python setup.py -l
 
 If any software can not be installed, look into their official documentation.
-Most of time, , see dependentsoft_ to check whether all prerequisites are installed or not, usually it's the problem of numpy, cython or gcc compiler problem, try apt-get, yum, port and pypi to install cython, numpy.
+Most of time, see dependentsoft_ to check whether all prerequisites are installed or not, usually it's the problem of numpy, cython or gcc compiler problem, try apt-get, yum, port and pypi to install cython, numpy.
 Take a look at all software in the *software* directory to see what's going on.
 
 
@@ -289,4 +292,4 @@ Check demo data results,
                      nautilus local/
 
 
-For more options, see :ref:`Manual <Manual>`.
+For more options, see Manual.
