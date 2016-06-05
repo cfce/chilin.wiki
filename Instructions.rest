@@ -156,6 +156,7 @@ Each step control is tolerant, continue running even tool failed processing.
 
 Instructions to config file
 ==============================
+
 Please see in the http://cistrome.org/chilin/Manual.html#instructions-to-config-file.
 
 
@@ -167,11 +168,9 @@ The output prefix is from:
 * `simple-mode`_ -i id specified, or `run-mode`_ filled in :envvar:`[basics] <[basics]>` section :envvar:`id <id>` part.
 * The output directory is `simple mode` -o output specified or 2. `run-mode`_  filled in :envvar:`[basics] <[basics]>` section :envvar:`output <output>` part.
 * For a fully test dataset with replicates of treatments and replicates of controls, the results folder are like following, which are generated with *-dont_remove* option, to preserve all temporary files, use *-dont_remove* option.
-..
-
-.. _cleaner:
 
 Without `--dont_remove` option, the work directory would be cleaned up::
+
 
   id
   |-- attic
