@@ -23,14 +23,6 @@ Cistrome related quality metrics will be released along with the paper.
 
 * Instructions to data analysis results
 
-Table of contents
-=================
-
-   Installation
-   Manual
-   API
-   Appendix
-
 ------
 
 **Getting help**
