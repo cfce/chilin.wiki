@@ -1,7 +1,7 @@
 Table of contents
 =================
 
-   Installation_
+   **Installation**_
 
    **Manual**
 
@@ -9,4 +9,4 @@ Table of contents
 
    **Appendix**
 
-.. Installation:https://github.com/cfce/chilin/wiki/Installation
+.. _Installation:https://github.com/cfce/chilin/wiki/Installation
