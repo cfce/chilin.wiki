@@ -166,6 +166,8 @@ Test and install pipeline software
 
 - Type "which gcc g++ java make gs convert pdflatex R cython" to check the installation.
 
+.. _dependentsoft: https://github.com/cfce/chilin/wiki/Installation#dependent-software-list
+
 After solving the dependentsoft_, install chitin as followings,
 
      .. code-block:: bash
