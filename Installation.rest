@@ -261,7 +261,7 @@ after conf, see details about this in :envvar:`[species] <[species]>`.
 .. literalinclude:: ../chilin.conf
 
 
-Lastly, Installation of `mdseqpos`_ needs R `seqLogo` package, open R console and install dependent R packages:
+Lastly, Installation of mdseqpos needs R `seqLogo` package, open R console and install dependent R packages:
 
      .. code-block:: bash
 
@@ -294,4 +294,6 @@ Check demo data results,
                      nautilus local/
 
 
-For more options, see Manual.
+For more usage options, see Manual_.
+
+.. _Manual: https://github.com/cfce/chilin/wiki/Instructions
