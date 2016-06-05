@@ -1,6 +1,8 @@
 Table of contents
 =================
 
+   [Home](https://github.com/cfce/chilin/wiki#chip-seq-data-quality-and-analysis-pipeline)
+
    [Installation](https://github.com/cfce/chilin/wiki/Installation)
 
    [Instruction](https://github.com/cfce/chilin/wiki/Instructions)
