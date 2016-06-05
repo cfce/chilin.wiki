@@ -7,7 +7,7 @@ Appendix: Dependent data
 Get dependent data
 ------------------
 
-ChiLin support all species listed on UCSC website, which includes dependent data as we list in :envvar:`[species] <[species]>`:
+ChiLin support all species listed on UCSC website, which includes dependent data as we list in `species`:
 
 * (Must) genome index for your species, we recommended bwa index.
 
@@ -38,9 +38,9 @@ Data details
 ============================   =====================  =========================
 Data Name                       Used by                Data Source
 ============================   =====================  =========================
-:envvar:`genome_index`          bwa/bowtie/star        raw fasta indexed files
-:envvar:`genome_dir`            bwa/bowtie/star        genome fasta files
-:envvar:`conservation`          conservation_plot.py   wiggle files
+genome_index                   bwa/bowtie/star        raw fasta indexed files
+genome_dir                     bwa/bowtie/star        genome fasta files
+conservation                   conservation_plot.py   wiggle files
 ============================   =====================  =========================
 
 .. _genome:
@@ -68,11 +68,11 @@ mm10                           mm10_raw_                       mm10_mask_
 ============================   =====================  ==========================================
 Data Name                       Used by                Data Source
 ============================   =====================  ==========================================
-:envvar:`chrom_len`             samtools              `UCSC table browser`_
-:envvar:`dhs`                   bedtools               Union DHS regions from Cistrome DB
-:envvar:`velcro`                bedtools               blacklist regions
-:envvar:`geneTable`             bedAnnotate           `UCSC table browser`_
-:envvar:`[contamination]`	bwa                   `Mycoplasma`_ genome index(set by --mapper)
+chrom_len                        samtools              `UCSC table browser`_
+dhs                              bedtools               Union DHS regions from Cistrome DB
+velcro                           bedrolls               blacklist regions
+geneTable                        bedAnnotate           `UCSC table browser`_
+contamination                  	bwa                   `Mycoplasma`_ genome index(set by --mapper)
 ============================   =====================  ==========================================
 
 * Followings is how we generate these reference files, if you have any species other than hg19/hg38/mm9/mm10, you can find the reference files with the similar ways.
