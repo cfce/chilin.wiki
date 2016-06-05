@@ -63,7 +63,7 @@ simple mode useful option
 * -p peaks calling type, narrow or broad or both, #e.g., If your factor is transcription factor, and you want to call narrow peaks only, or broad histone mark with broad peak calling
 * -i prefix of the output name
 * -o output results directory
-* -s species, must be filled, the -s option is corresponding to your filled python config file [section], see section for details, :envvar:`[species] <[species]>`.
+* -s species, must be filled, the -s option is corresponding to your filled python config file [section], see section for details, `[species]`.
 * -u user
 * --pe pair end mode
 * --pe pair end mode
@@ -76,7 +76,7 @@ simple mode useful option
 
 This mode is to generate config file for `run-mode`_. A config file is look like this,
 
-- The major section user needs to fill is the :envvar:`[basics] <[basics]>` section.
+- The major section user needs to fill is the `[basics]` section.
 
 .. code-block:: bash
 
