@@ -1,0 +1,34 @@
+chilin2
+=======
+
+extend your pipeline
+---------------------
+ChiLin is written with python and shell, it's easy to extend to fit your need.
+
+* in chilin2/modules/, `mkdir chilin2/modules/my_pipe && touch chilin2/modules/my_pipe/__init__.py`
+* write your command into chilin2/modules/my_pipe/__init__.py like following:
+
+.. code-block:: python
+
+    from samflow.command import ShellCommand
+    from samflow.workflow import attach_back
+    def tail(workflow, conf):
+        tail = attach_back(workflow,
+        ShellCommand(
+        """{tool} -50 {input[peaks]} > {output[p]}
+        """,
+        tool = "sort",
+        input = {"peaks": conf.prefix + "_sort_peaks.narrowPeak"},
+        output = {"p":conf.prefix + "_sort_peaks_tail_50.narrowPeak"},
+        name = "get tail lines"))
+
+
+.. code-block:: python
+
+    from chilin2.modules.my_pipe import tail
+    ....
+    #at line 349
+    if need_run(13):
+       bld.build(tail)
+
+
