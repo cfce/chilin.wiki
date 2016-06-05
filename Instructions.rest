@@ -153,11 +153,37 @@ Each step control is tolerant, continue running even tool failed processing.
 - --threads, BWA, Bowtie and FastQC multithreads options.
 - --mapper, to choose mapping tools, should match your genome index 
 
-
 Instructions to config file
 ==============================
 
-Please see in the http://cistrome.org/chilin/Manual.html#instructions-to-config-file.
+basics
+----------------------------
+
+http://cistrome.org/chilin/Manual.html#basics
+
+tool
+----------------------------
+http://cistrome.org/chilin/Manual.html#tool
+
+species
+----------------------------
+
+You can add as many species as possible. To add species, first you need to read `dependent data`_ section to fill the following.
+Then, you should fill the config files species section, the rule is like follows, e.g. hg19 assembly.
+
+
+.. _dependent data: https://github.com/cfce/chilin/wiki/Appendix#data-details
+
+Fill species section like this: http://cistrome.org/chilin/Manual.html#species
+
+contamination
+----------------------------
+
+you can add all species you are suspicious of sampling swap or library contamination. http://cistrome.org/chilin/Manual.html#contamination
+
+software options
+----------------------------
+ChiLin has some user-defined parameters for macs2, regulatory potential, conservation score and motif analysis http://cistrome.org/chilin/Manual.html#software-options.
 
 
 Instructions to results
@@ -165,12 +191,14 @@ Instructions to results
 
 The output prefix is from:
 
-* `simple-mode`_ -i id specified, or `run-mode`_ filled in :envvar:`[basics] <[basics]>` section :envvar:`id <id>` part.
-* The output directory is `simple mode` -o output specified or 2. `run-mode`_  filled in :envvar:`[basics] <[basics]>` section :envvar:`output <output>` part.
+* `simple-mode`_ -i id specified, or `run-mode`_ filled in `basics` section `id` part.
+* The output directory is `simple mode` -o output specified or 2. `run-mode`_  filled in `basics` section `output`.
 * For a fully test dataset with replicates of treatments and replicates of controls, the results folder are like following, which are generated with *-dont_remove* option, to preserve all temporary files, use *-dont_remove* option.
+..
+
+.. _cleaner:
 
 Without `--dont_remove` option, the work directory would be cleaned up::
-
 
   id
   |-- attic
@@ -210,6 +238,8 @@ Without `--dont_remove` option, the work directory would be cleaned up::
   |-- id_treat_rep2_peaks.xls
   |-- id_treat_rep2_sort_peaks.narrowPeak
   `-- id_treat_rep2_treat.bw
+
+
 
 
 Built-in tools
