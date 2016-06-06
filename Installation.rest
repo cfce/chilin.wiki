@@ -11,9 +11,9 @@ Before installation, make sure that you have gcc, g++, make and java in place, w
 Dependent software list
 =======================
 
-.. note::
+python must be 2.7 version for macs2 support.
 
-   python must be 2.7 version for macs2 support.
+List of dependent software:
 
 ============================   ==============================      ======================================
 Tool                           debian/centos/mac                     Usage for ChiLin
