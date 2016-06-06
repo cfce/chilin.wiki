@@ -38,9 +38,10 @@ bedClip                        built-in                            `UCSC binary`
 bedGraphToBigWig               built-in                            `UCSC binary`_ (packaged into chilin)
 wigCorrelate                   built-in                            `UCSC binary`_ (packaged into chilin)
 wigToBigWig                    built-in                            `UCSC binary`_ (packaged into chilin)
-mdseqpos                    built-in                             packaged into chilin
+mdseqpos                       built-in                             packaged into chilin
 ============================   ==============================      ======================================
 
+--------
 
 .. _seqtk: https://github.com/lh3/seqtk
 .. _mdseqpos: https://bitbucket.org/cistrome/cistrome-applications-harvard
@@ -68,7 +69,6 @@ mdseqpos                    built-in                             packaged into c
 .. _ImageMagick: http://www.imagemagick.org/script/download.php
 .. _ghostscript: http://www.ghostscript.com/download/gsdnld.html
 
---------
 
 Ubuntu and debian installation
 ==============================
