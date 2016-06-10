@@ -143,15 +143,6 @@ For mac, we suggest using `macports`_, before install macport, user need to have
 
 Install R_, MacTex, ImageMagick_ and ghostscript_ manually.
 
-See the method to use gcc on mac instead llvm <http://stackoverflow.com/questions/8361002/how-to-use-the-gcc-installed-in-macports/8372496#8372496> and <http://stackoverflow.com/questions/837992/update-gcc-on-osx>
-
-.. code-block:: bash
-
-                port search gcc
-                sudo port install gcc49
-                sudo port select --set gcc mp-gcc49
-
-
 Then continue to install chilin_.
 
 --------
