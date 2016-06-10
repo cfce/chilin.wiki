@@ -177,13 +177,6 @@ After solving the dependentsoft_, install chitin as followings,
                      cd chilin
                      python setup.py install -f
 
-
-If any error encountered, continue with
-
-.. code-block:: bash
-   
-                source chilin_env/bin/activate && pip install cython numpy --upgrade && python setup.py install -f
-
 Then, check your installation::
 
                 source chilin_env/bin/activate
@@ -193,6 +186,12 @@ Then, check your installation::
 If any software can not be installed, look into their official documentation.
 Most of time, see dependentsoft_ to check whether all prerequisites are installed or not, usually it's the problem of numpy, cython or gcc compiler problem, try apt-get, yum, port and pypi to install cython, numpy.
 Take a look at all software in the *software* directory to see what's going on.
+
+If you modify the code or update any part of the configuration file, reinstall the package only
+
+.. code-block:: bash
+   
+                source chilin_env/bin/activate && python setup.py install 
 
 
 Download dependent data for hg38_, hg19_, mm9_, or mm10_
